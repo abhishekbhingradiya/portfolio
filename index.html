@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abhishekkumar Bhingradiya | Portfolio</title>
+  <meta name="description" content="Portfolio of Abhishekkumar Bhingradiya – Electrical Engineering & IT student. Projects in Frontend, Embedded, FPGA, Automation." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a class="logo" href="#top">Abhishekkumar</a>
+
+    <button class="menuBtn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="menu" id="menu">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="pill">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="heroText">
+        <p class="kicker">B.Eng Student • Electrical Engineering & Information Technology</p>
+        <h1>Building reliable systems—from embedded to web.</h1>
+        <p class="lead">
+          I enjoy solving real-world problems with structured debugging, clean documentation, and practical prototypes.
+        </p>
+
+        <div class="ctaRow">
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn" href="mailto:abhishekbhingradiya756@gmail.com">Email me</a>
+        </div>
+
+        <div class="linksRow">
+          <a href="https://www.linkedin.com/in/Abhishekkumar-Bhingradiya/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <span class="dot">•</span>
+          <a href="https://github.com/abhishekbhingradiya" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+
+      <div class="heroCard">
+        <div class="miniCard">
+          <div class="miniLabel">Location</div>
+          <div class="miniValue">Weingarten, DE</div>
+        </div>
+        <div class="miniCard">
+          <div class="miniLabel">Languages</div>
+          <div class="miniValue">EN (C1), DE (B2)</div>
+        </div>
+        <div class="miniCard">
+          <div class="miniLabel">Focus</div>
+          <div class="miniValue">Frontend • Embedded • FPGA</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="sectionHead">
+        <h2>Projects</h2>
+        <p class="muted">Live demos + source code.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Frontend Mini Dashboard</h3>
+          <p class="muted">
+            Vanilla HTML/CSS/JS dashboard with JSON fetch, search + filtering.
+          </p>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Fetch</span>
+          </div>
+          <div class="cardActions">
+            <a class="btn small primary" href="https://abhishekbhingradiya.github.io/frontend-mini-dashboard/" target="_blank" rel="noreferrer">Live</a>
+            <a class="btn small" href="https://github.com/abhishekbhingradiya/frontend-mini-dashboard" target="_blank" rel="noreferrer">Code</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>PowerShell Process Automation</h3>
+          <p class="muted">
+            Automated file organization and workflow data evaluation to improve efficiency.
+          </p>
+          <div class="tags">
+            <span>PowerShell</span><span>Automation</span><span>Windows</span>
+          </div>
+          <div class="cardActions">
+            <a class="btn small" href="https://github.com/abhishekbhingradiya" target="_blank" rel="noreferrer">Repo</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>FPGA VGA Timing Controller</h3>
+          <p class="muted">
+            VHDL VGA timing (640×480@60Hz) with testbenches and timing analysis in Vivado.
+          </p>
+          <div class="tags">
+            <span>VHDL</span><span>Vivado</span><span>Timing</span>
+          </div>
+          <div class="cardActions">
+            <a class="btn small" href="https://github.com/abhishekbhingradiya" target="_blank" rel="noreferrer">Repo</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Robot Car (OpenCV + LiDAR)</h3>
+          <p class="muted">
+            Line following + obstacle detection with sensor fusion for safe navigation.
+          </p>
+          <div class="tags">
+            <span>Python</span><span>OpenCV</span><span>LiDAR</span>
+          </div>
+          <div class="cardActions">
+            <a class="btn small" href="https://github.com/abhishekbhingradiya" target="_blank" rel="noreferrer">Repo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="sectionHead">
+        <h2>Skills</h2>
+        <p class="muted">Tools and technologies I use.</p>
+      </div>
+
+      <div class="chips">
+        <span>C/C++</span><span>Python</span><span>Java</span><span>Git</span><span>Docker</span>
+        <span>Linux</span><span>Windows</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>MATLAB</span><span>VHDL</span><span>Vivado</span><span>PowerShell</span>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="sectionHead">
+        <h2>About</h2>
+        <p class="muted">Short background.</p>
+      </div>
+
+      <div class="about">
+        <p>
+          I’m a Bachelor student in Electrical Engineering & Information Technology at RWU.
+          I like combining hardware + software, and I learn fast by building projects end-to-end.
+        </p>
+        <ul>
+          <li>Structured troubleshooting & documentation</li>
+          <li>Teamwork in multi-component projects (robotics/embedded)</li>
+          <li>Interest in modern software development (agile, clean code)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="sectionHead">
+        <h2>Contact</h2>
+        <p class="muted">Fastest way: email.</p>
+      </div>
+
+      <div class="contactCard">
+        <div>
+          <div class="muted">Email</div>
+          <a class="bigLink" href="mailto:abhishekbhingradiya756@gmail.com">abhishekbhingradiya756@gmail.com</a>
+        </div>
+        <div class="contactActions">
+          <a class="btn primary" href="mailto:abhishekbhingradiya756@gmail.com">Send email</a>
+          <a class="btn" href="https://www.linkedin.com/in/Abhishekkumar-Bhingradiya/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span class="muted">© <span id="year"></span> Abhishekkumar Bhingradiya</span>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
